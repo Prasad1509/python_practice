@@ -4,7 +4,7 @@
 # In[5]:
                                                 
 
-queue=[]
+queue=[]                    
 queue.append(10)
 queue
 
