@@ -4,7 +4,7 @@ sets = {1, 2, 3, 4, 4}
 print(sets)
 
 Explanation:
-Sets do not allow duplicate values, so 4 appears only once.
+Sets do not allow duplicate values, so 4 appears only once                       
 
 Output
 
