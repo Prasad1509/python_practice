@@ -11,7 +11,6 @@ queue
 
 # In[6]:
 
-
 queue.append(20)
 queue.append(30)
 queue.append(40)
